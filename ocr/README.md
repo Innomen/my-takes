@@ -312,5 +312,6 @@ The image remains authoritative; OCR can misread names, punctuation, and interfa
 307. [Transcript](Screenshot_20261215_141742.md) · [source image](../Screenshot_20261215_141742.png)
 308. [Transcript](Screenshot_20261215_141809.md) · [source image](../Screenshot_20261215_141809.png)
 309. [Transcript](Screenshot_20261216_112755.md) · [source image](../Screenshot_20261216_112755.png)
-310. [Transcript](harp%20lost%20Screenshot_20260725_101023.md) · [source image](../harp%20lost%20Screenshot_20260725_101023.png)
-311. [Transcript](the%20fucking%20comments%20are%20all%20like%20this%20apart%20from%20mine%20Screenshot_20260710_133544.md) · [source image](../the%20fucking%20comments%20are%20all%20like%20this%20apart%20from%20mine%20Screenshot_20260710_133544.png)
+310. [Transcript](Screenshot_20261216_125808.md) · [source image](../Screenshot_20261216_125808.png)
+311. [Transcript](harp%20lost%20Screenshot_20260725_101023.md) · [source image](../harp%20lost%20Screenshot_20260725_101023.png)
+312. [Transcript](the%20fucking%20comments%20are%20all%20like%20this%20apart%20from%20mine%20Screenshot_20260710_133544.md) · [source image](../the%20fucking%20comments%20are%20all%20like%20this%20apart%20from%20mine%20Screenshot_20260710_133544.png)
